@@ -1,0 +1,4 @@
+com\example\microserviciousuarios\repository\UsuarioRepository.class
+com\example\microserviciousuarios\controller\UsuarioController.class
+com\example\microserviciousuarios\entity\Usuario.class
+com\example\microserviciousuarios\MicroservicioUsuariosApplication.class
